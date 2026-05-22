@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Use R-Assure's free financial calculators – EMI Calculator, SIP Calculator, FD Calculator, Retirement Planner & Goal Calculator.">
+  <title>Financial Calculators – R-Assure | EMI, SIP, FD, Retirement Calculator</title>
+  <link rel="canonical" href="https://www.rassure.in/calculators">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar d-none d-lg-block">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center">
+      <div class="top-bar-left">
+        <span><i class="fas fa-phone-alt"></i> +91-9876543210</span>
+        <span><i class="fas fa-envelope"></i> info@rassure.in</span>
+        <span><i class="fas fa-clock"></i> Mon–Sat: 9:30 AM – 6:30 PM</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="https://wa.me/919876543210" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-main">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html">
+      <span class="logo-text">R-<span>Assure</span></span>
+      <span class="logo-tagline">Your Trusted Financial Partner</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><i class="fas fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="services.html" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="personal-loan.html">Personal Loans</a></li>
+            <li><a class="dropdown-item" href="business-loan.html">Business Loans</a></li>
+            <li><a class="dropdown-item" href="home-loan.html">Home Loans</a></li>
+            <li><a class="dropdown-item" href="loan-against-property.html">Loan Against Property</a></li>
+            <li><a class="dropdown-item" href="credit-card.html">Credit Card</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="insurance.html">Insurance</a></li>
+            <li><a class="dropdown-item" href="mutual-funds.html">Mutual Funds</a></li>
+            <li><a class="dropdown-item" href="fixed-deposit.html">Fixed Deposits</a></li>
+            <li><a class="dropdown-item" href="financial-planning.html">Financial Planning</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="partners.html">Partners</a></li>
+        <li class="nav-item"><a class="nav-link active" href="calculators.html">Calculators</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="navbar-cta">
+        <a href="apply-now.html" class="btn btn-apply">Apply Now</a>
+        <a href="free-consultation.html" class="btn btn-consult">Free Consultation</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+  <div class="container">
+    <h1>Financial Calculators</h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+        <li class="breadcrumb-item active">Calculators</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- CALCULATORS SECTION -->
+<section class="section-pad">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Plan Your Finances</span>
+      <h2 class="section-title">Free Financial Calculators</h2>
+      <p class="section-subtitle">Use our easy-to-use calculators to plan your EMIs, investments, retirement, and financial goals. Make informed decisions with accurate numbers.</p>
+    </div>
+
+    <!-- Tab Navigation -->
+    <ul class="nav nav-pills justify-content-center mb-4 flex-wrap" id="calcTabs" role="tablist" data-aos="fade-up">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="emi-tab" data-bs-toggle="pill" data-bs-target="#emiCalc" type="button" role="tab">EMI Calculator</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="sip-tab" data-bs-toggle="pill" data-bs-target="#sipCalc" type="button" role="tab">SIP Calculator</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="fd-tab" data-bs-toggle="pill" data-bs-target="#fdCalc" type="button" role="tab">FD Calculator</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="ret-tab" data-bs-toggle="pill" data-bs-target="#retCalc" type="button" role="tab">Retirement Calculator</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="goal-tab" data-bs-toggle="pill" data-bs-target="#goalCalc" type="button" role="tab">Goal Calculator</button>
+      </li>
+    </ul>
+
+    <!-- Tab Content -->
+    <div class="tab-content" id="calcTabContent" data-aos="fade-up">
+
+      <!-- EMI Calculator -->
+      <div class="tab-pane fade show active" id="emiCalc" role="tabpanel">
+        <div class="calculator-card">
+          <h4><i class="fas fa-calculator me-2"></i>EMI Calculator</h4>
+          <p class="text-muted">Calculate your Equated Monthly Installment for any loan amount.</p>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label">Loan Amount (₹)</label>
+              <input type="number" class="form-control" id="emiLoanAmount" value="1000000">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Interest Rate (% per annum)</label>
+              <input type="number" class="form-control" id="emiRate" value="10.5" step="0.1">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Tenure (Years)</label>
+              <input type="number" class="form-control" id="emiTenure" value="5">
+            </div>
+            <div class="col-12">
+              <button class="btn btn-apply mt-2" onclick="calculateEMI()"><i class="fas fa-calculator me-2"></i>Calculate EMI</button>
+            </div>
+          </div>
+          <div class="result-box mt-4" style="display:none;" id="emiResultBox">
+            <div class="row g-3 text-center">
+              <div class="col-md-4">
+                <h6>Monthly EMI</h6>
+                <p class="result-value" id="emiResult">-</p>
+              </div>
+              <div class="col-md-4">
+                <h6>Total Payment</h6>
+                <p class="result-value" id="emiTotal">-</p>
+              </div>
+              <div class="col-md-4">
+                <h6>Total Interest</h6>
+                <p class="result-value" id="emiInterest">-</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIP Calculator -->
+      <div class="tab-pane fade" id="sipCalc" role="tabpanel">
+        <div class="calculator-card">
+          <h4><i class="fas fa-chart-line me-2"></i>SIP Calculator</h4>
+          <p class="text-muted">Calculate the future value of your Systematic Investment Plan.</p>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label">Monthly Investment (₹)</label>
+              <input type="number" class="form-control" id="sipAmount" value="5000">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Expected Return (% per annum)</label>
+              <input type="number" class="form-control" id="sipRate" value="12" step="0.1">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Investment Period (Years)</label>
+              <input type="number" class="form-control" id="sipYears" value="10">
+            </div>
+            <div class="col-12">
+              <button class="btn btn-apply mt-2" onclick="calculateSIP()"><i class="fas fa-calculator me-2"></i>Calculate SIP</button>
+            </div>
+          </div>
+          <div class="result-box mt-4" style="display:none;" id="sipResultBox">
+            <div class="row g-3 text-center">
+              <div class="col-md-4">
+                <h6>Maturity Value</h6>
+                <p class="result-value" id="sipMaturity">-</p>
+              </div>
+              <div class="col-md-4">
+                <h6>Amount Invested</h6>
+                <p class="result-value" id="sipInvested">-</p>
+              </div>
+              <div class="col-md-4">
+                <h6>Wealth Gained</h6>
+                <p class="result-value" id="sipReturns">-</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FD Calculator -->
+      <div class="tab-pane fade" id="fdCalc" role="tabpanel">
+        <div class="calculator-card">
+          <h4><i class="fas fa-piggy-bank me-2"></i>FD Calculator</h4>
+          <p class="text-muted">Calculate the maturity amount for your Fixed Deposit investment.</p>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label">Deposit Amount (₹)</label>
+              <input type="number" class="form-control" id="fdAmount" value="500000">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Interest Rate (% per annum)</label>
+              <input type="number" class="form-control" id="fdRate" value="7.5" step="0.1">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Tenure (Years)</label>
+              <input type="number" class="form-control" id="fdYears" value="5">
+            </div>
+            <div class="col-12">
+              <button class="btn btn-apply mt-2" onclick="calculateFD()"><i class="fas fa-calculator me-2"></i>Calculate FD</button>
+            </div>
+          </div>
+          <div class="result-box mt-4" style="display:none;" id="fdResultBox">
+            <div class="row g-3 text-center">
+              <div class="col-md-6">
+                <h6>Maturity Amount</h6>
+                <p class="result-value" id="fdMaturity">-</p>
+              </div>
+              <div class="col-md-6">
+                <h6>Total Interest Earned</h6>
+                <p class="result-value" id="fdInterest">-</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Retirement Calculator -->
+      <div class="tab-pane fade" id="retCalc" role="tabpanel">
+        <div class="calculator-card">
+          <h4><i class="fas fa-umbrella-beach me-2"></i>Retirement Calculator</h4>
+          <p class="text-muted">Plan your retirement corpus and monthly SIP needed to achieve it.</p>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label">Current Age</label>
+              <input type="number" class="form-control" id="retCurrentAge" value="30">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Retirement Age</label>
+              <input type="number" class="form-control" id="retRetireAge" value="60">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Monthly Expenses (₹)</label>
+              <input type="number" class="form-control" id="retMonthlyExp" value="50000">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Expected Inflation (%)</label>
+              <input type="number" class="form-control" id="retInflation" value="6" step="0.1">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Expected Returns (%)</label>
+              <input type="number" class="form-control" id="retReturns" value="12" step="0.1">
+            </div>
+            <div class="col-12">
+              <button class="btn btn-apply mt-2" onclick="calculateRetirement()"><i class="fas fa-calculator me-2"></i>Calculate Retirement</button>
+            </div>
+          </div>
+          <div class="result-box mt-4" style="display:none;" id="retResultBox">
+            <div class="row g-3 text-center">
+              <div class="col-md-6">
+                <h6>Required Retirement Corpus</h6>
+                <p class="result-value" id="retCorpus">-</p>
+              </div>
+              <div class="col-md-6">
+                <h6>Monthly SIP Needed</h6>
+                <p class="result-value" id="retSIP">-</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Goal Calculator -->
+      <div class="tab-pane fade" id="goalCalc" role="tabpanel">
+        <div class="calculator-card">
+          <h4><i class="fas fa-bullseye me-2"></i>Goal Calculator</h4>
+          <p class="text-muted">Calculate how much you need to invest to reach your financial goal.</p>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <label class="form-label">Goal Amount (₹)</label>
+              <input type="number" class="form-control" id="goalAmount" value="5000000">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Time Period (Years)</label>
+              <input type="number" class="form-control" id="goalYears" value="10">
+            </div>
+            <div class="col-md-4">
+              <label class="form-label">Expected Return (% per annum)</label>
+              <input type="number" class="form-control" id="goalRate" value="12" step="0.1">
+            </div>
+            <div class="col-12">
+              <button class="btn btn-apply mt-2" onclick="calculateGoal()"><i class="fas fa-calculator me-2"></i>Calculate Goal</button>
+            </div>
+          </div>
+          <div class="result-box mt-4" style="display:none;" id="goalResultBox">
+            <div class="row g-3 text-center">
+              <div class="col-md-6">
+                <h6>Monthly SIP Required</h6>
+                <p class="result-value" id="goalSIP">-</p>
+              </div>
+              <div class="col-md-6">
+                <h6>Lumpsum Required</h6>
+                <p class="result-value" id="goalLumpsum">-</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container" data-aos="fade-up">
+    <h2>Need Expert Financial Advice?</h2>
+    <p>Our certified advisors can help you make the right financial decisions.</p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap">
+      <a href="apply-now.html" class="btn-cta"><i class="fas fa-paper-plane"></i> Apply Now</a>
+      <a href="free-consultation.html" class="btn-accent"><i class="fas fa-headset"></i> Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <h5>R-<span style="color:#ff6b00;">Assure</span></h5>
+        <p>Your trusted partner for loans, insurance & financial growth.</p>
+        <div class="footer-social mt-3">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Quick Links</h5>
+        <ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="calculators.html">Calculators</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Services</h5>
+        <ul><li><a href="personal-loan.html">Personal Loan</a></li><li><a href="business-loan.html">Business Loan</a></li><li><a href="home-loan.html">Home Loan</a></li><li><a href="insurance.html">Insurance</a></li><li><a href="mutual-funds.html">Mutual Funds</a></li></ul>
+      </div>
+      <div class="col-lg-2 col-md-6">
+        <h5>Policies</h5>
+        <ul><li><a href="policies/privacy-policy.html">Privacy Policy</a></li><li><a href="policies/terms-conditions.html">Terms</a></li><li><a href="policies/disclaimer.html">Disclaimer</a></li></ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <h5>Contact</h5>
+        <ul>
+          <li><i class="fas fa-phone-alt" style="color:#ffb400;margin-right:8px;"></i>+91-9876543210</li>
+          <li><i class="fas fa-envelope" style="color:#ffb400;margin-right:8px;"></i>info@rassure.in</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container text-center"><p class="mb-0">&copy; 2026 R-Assure. All Rights Reserved.</p></div></div>
+</footer>
+
+<!-- Floating Buttons -->
+<a href="https://wa.me/919876543210" class="floating-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:+919876543210" class="floating-call"><i class="fas fa-phone-alt"></i></a>
+<div class="back-to-top"><i class="fas fa-chevron-up"></i></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script src="../assets/js/main.js"></script>
+
+<script>
+function formatCurrency(num) {
+  return '₹' + num.toLocaleString('en-IN', {maximumFractionDigits: 0});
+}
+
+function calculateEMI() {
+  const P = parseFloat(document.getElementById('emiLoanAmount').value);
+  const r = parseFloat(document.getElementById('emiRate').value) / 1200;
+  const n = parseFloat(document.getElementById('emiTenure').value) * 12;
+  const emi = P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+  const total = emi * n;
+  const interest = total - P;
+  document.getElementById('emiResult').textContent = formatCurrency(emi);
+  document.getElementById('emiTotal').textContent = formatCurrency(total);
+  document.getElementById('emiInterest').textContent = formatCurrency(interest);
+  document.getElementById('emiResultBox').style.display = 'block';
+}
+
+function calculateSIP() {
+  const P = parseFloat(document.getElementById('sipAmount').value);
+  const r = parseFloat(document.getElementById('sipRate').value) / 1200;
+  const n = parseFloat(document.getElementById('sipYears').value) * 12;
+  const maturity = P * ((Math.pow(1 + r, n) - 1) / r) * (1 + r);
+  const invested = P * n;
+  const returns = maturity - invested;
+  document.getElementById('sipMaturity').textContent = formatCurrency(maturity);
+  document.getElementById('sipInvested').textContent = formatCurrency(invested);
+  document.getElementById('sipReturns').textContent = formatCurrency(returns);
+  document.getElementById('sipResultBox').style.display = 'block';
+}
+
+function calculateFD() {
+  const P = parseFloat(document.getElementById('fdAmount').value);
+  const r = parseFloat(document.getElementById('fdRate').value) / 100;
+  const n = parseFloat(document.getElementById('fdYears').value);
+  const maturity = P * Math.pow(1 + r / 4, 4 * n);
+  const interest = maturity - P;
+  document.getElementById('fdMaturity').textContent = formatCurrency(maturity);
+  document.getElementById('fdInterest').textContent = formatCurrency(interest);
+  document.getElementById('fdResultBox').style.display = 'block';
+}
+
+function calculateRetirement() {
+  const currentAge = parseFloat(document.getElementById('retCurrentAge').value);
+  const retireAge = parseFloat(document.getElementById('retRetireAge').value);
+  const monthlyExp = parseFloat(document.getElementById('retMonthlyExp').value);
+  const inflation = parseFloat(document.getElementById('retInflation').value) / 100;
+  const returns = parseFloat(document.getElementById('retReturns').value) / 100;
+  const years = retireAge - currentAge;
+  const futureMonthlyExp = monthlyExp * Math.pow(1 + inflation, years);
+  const corpus = futureMonthlyExp * 12 * 25;
+  const monthlyReturn = returns / 12;
+  const months = years * 12;
+  const sip = corpus / (((Math.pow(1 + monthlyReturn, months) - 1) / monthlyReturn) * (1 + monthlyReturn));
+  document.getElementById('retCorpus').textContent = formatCurrency(corpus);
+  document.getElementById('retSIP').textContent = formatCurrency(sip);
+  document.getElementById('retResultBox').style.display = 'block';
+}
+
+function calculateGoal() {
+  const goal = parseFloat(document.getElementById('goalAmount').value);
+  const years = parseFloat(document.getElementById('goalYears').value);
+  const rate = parseFloat(document.getElementById('goalRate').value) / 100;
+  const monthlyRate = rate / 12;
+  const months = years * 12;
+  const sip = goal / (((Math.pow(1 + monthlyRate, months) - 1) / monthlyRate) * (1 + monthlyRate));
+  const lumpsum = goal / Math.pow(1 + rate, years);
+  document.getElementById('goalSIP').textContent = formatCurrency(sip);
+  document.getElementById('goalLumpsum').textContent = formatCurrency(lumpsum);
+  document.getElementById('goalResultBox').style.display = 'block';
+}
+</script>
+</body>
+</html>
